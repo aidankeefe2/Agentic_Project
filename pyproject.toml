@@ -1,0 +1,18 @@
+[project]
+name = "appointment-agent"
+version = "0.1.0"
+description = "Agentic appointment assistant with HITL and middleware"
+requires-python = ">=3.10"
+readme = "README.md"
+
+dependencies = [
+  "streamlit>=1.32.0",
+  "langchain>=0.2.14",
+  "langchain-openai>=0.1.22",
+  "python-dotenv>=1.0.1",
+  "python-dateutil>=2.9.0",
+  "dateparser>=1.2.0",
+]
+
+[tool.ruff]
+line-length = 100
