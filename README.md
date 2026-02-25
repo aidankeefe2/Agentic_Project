@@ -98,3 +98,4 @@ log_id,patient_id,event_type,payload,status,created_at
 - Appointment times are limited to weekdays 09:00–17:00 AST.
 - Natural language parsing is best-effort and may ask for clarification.
 - Reason extraction is sanitized to avoid dates/times being misinterpreted as medical reasons.
+- LinkedIn Demo: https://www.linkedin.com/posts/aidan-keefe-9a91011ba_for-a-class-assignment-i-wanted-to-learn-activity-7432504258333294592-M1vk?utm_source=share&utm_medium=member_desktop&rcm=ACoAADLquFEBfbDBtNyQE7dxd6bcoedMZnIqsJM
